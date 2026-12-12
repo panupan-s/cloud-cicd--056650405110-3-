@@ -24,7 +24,7 @@ border-radius: 99px; }
 <p>อัปเดตครั้งรั้ที่ 2: ทดลอง ContinuousDeployment</p>
 <p>เวอร์ชันหน้าเว็บ: <span class="tag">1.1.0</span></p>
 <p>สถานะจาก API: <b id="status">กําลังโหลด...</b></p>
-<p>เว็บนี้ deploy อัตโนมัติจาก GitHub ผ่าผ่ น Cloudflare Pages</p>
+<p>เว็บนี้ deploy อัตโนมัติจาก GitHub ผ่าน Cloudflare Pages</p>
 </main>
 <script>
 fetch("/api/status")
@@ -34,7 +34,7 @@ document.getElementById("status").textContent =
 `${d.status} · API v${d.version} · ${d.time}`;
 })
 .catch(() => {
-document.getElementById("status").textContent = "เรียก API ไม่สําม่ สํา เร็จ";
+document.getElementById("status").textContent = "เรียก API ไม่สำเร็จ";
 });
 </script>
 </body>
